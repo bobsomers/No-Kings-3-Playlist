@@ -32,7 +32,7 @@ There is a complete YouTube playlist here: https://www.youtube.com/playlist?list
 19. [It's Project 2025!](https://www.youtube.com/watch?v=V-YiJFIdI0I) by Mr. Newberger
 20. [My Beef with Jeffrey Epstein](https://www.youtube.com/watch?v=rB07L6JDOo0) by Mr. Newberger
 21. [He's Coverin' Up Them Files](https://www.youtube.com/watch?v=ln6PDMk5ApY) by Mr. Newberger
-22. [Lying Endlessly](https://www.youtube.com/watch?v=ln6PDMk5ApY) by Mr. Newberger
+22. [Lying Endlessly](https://www.youtube.com/watch?v=_IjDstNuhpM) by Mr. Newberger
 23. [How Do You Fire a Guy Like Stephen Miller?](https://www.youtube.com/watch?v=0I1BjNMIUv8) by Mr. Newberger
 24. [Defy Democracy](https://www.youtube.com/watch?v=KpPIxcntxkE) by Randy Rainbow
 25. [What Day/Night Is the Wildest Party on Your Island?](https://www.youtube.com/watch?v=ugmEXHfm6wo) by Mr. Newberger
